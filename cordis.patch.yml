@@ -1,0 +1,6 @@
+# Mount the Host half. The browser half rides this same row because it is
+# named by the bare package name.
+- insert:
+    - id: skill-mcp-manager
+      name: 'dsh-skill-mcp-manager'
+      config: {}

@@ -1,0 +1,54 @@
+# Dependencies (the bundle has none at runtime, but installs may create these)
+node_modules/
+.pnpm-store/
+
+# DSH runtime state — never commit another machine's data
+state.json
+state.json.*
+registry.json
+*.corrupt-*
+.skill-mcp-manager/
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+.credentials.yaml
+*.pem
+*.key
+
+# Logs and test output
+*.log
+logs/
+coverage/
+.tmp/
+temp/
+
+# Local screenshots and scratch captures (docs assets are kept)
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.webp
+*.harness-extract.*
+verify-*.local.*
+
+# Agents Notes. Kept local.
+docs/POSTMORTEM-*.md
+docs/ENGINEERING-NOTES.md
+docs/session-log*.md
+session-log.md
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package manager lockfiles are intentionally NOT ignored: pinning installs
+# for a public repo is a feature, not noise.
